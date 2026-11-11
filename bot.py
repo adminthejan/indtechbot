@@ -7,6 +7,7 @@ Starts:
   3. Trade monitor (every MONITOR_INTERVAL_MINUTES)
 """
 
+import utils.session
 import logging
 import os
 
